@@ -2,7 +2,7 @@ import React from "react";
 import SiteLayout from "@/components/SiteLayout.jsx";
 
 // TODO: set this to the real studio inbox
-const CONTACT_EMAIL = "contact@projectneverphorm.com";
+const CONTACT_EMAIL = "projectneverphorm@gmail.com";
 
 const HomePage = () => {
   return (
@@ -26,7 +26,7 @@ const HomePage = () => {
         <p className="np-label">Games</p>
         <article className="np-game">
           <span className="np-status">In development</span>
-          <h2>First title coming soon</h2>
+          <h2>First title in development</h2>
           <p>We're heads down on our first project. Details will show up here once it's ready to share.</p>
         </article>
       </section>
