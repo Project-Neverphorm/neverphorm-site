@@ -7,57 +7,67 @@ const CONTACT_EMAIL = "contact@projectneverphorm.com";
 const HomePage = () => {
   return (
     <SiteLayout description="Project Neverphorm is an independent game studio building games across every genre.">
-      <section id="games">
-        <div className="np-split">
-          <div>
-            <h1 style={{ margin: 0 }}>
-              <img
-                src="/pictures/indie-game-studio.png"
-                alt="Independent game studio"
-                style={{
-                  display: "block",
-                  width: "100%",
-                  maxWidth: 520,
-                  height: "auto",
-                  mixBlendMode: "multiply",
-                }}
-              />
-            </h1>
-          </div>
-          <div>
-            <h2>Games</h2>
-            <article className="np-game">
-              <h2 style={{ margin: 0 }}>In development</h2>
-            </article>
-          </div>
+      <section className="np-hero">
+        <img
+          className="np-logo"
+          src="/pictures/neverphorm-logo.png"
+          alt="Project Neverphorm"
+        />
+        <p className="np-tagline">
+          An independent game studio building the ideas that sat in a notebook for too long.
+        </p>
+        <div className="np-actions">
+          <a className="np-btn" href="#games">See what's in the works</a>
+          <a className="np-btn np-btn-ghost" href="#contact">Get in touch</a>
         </div>
       </section>
 
+      <section id="games">
+        <p className="np-label">Games</p>
+        <article className="np-game">
+          <span className="np-status">In development</span>
+          <h2>First title coming soon</h2>
+          <p>We're heads down on our first project. Details will show up here once it's ready to share.</p>
+        </article>
+      </section>
+
       <section id="about">
-        <h2>About the Studio</h2>
-        <p className="np-lede">
-          Project Neverphorm is an independent game studio founded in 2025 by Cody. There's been a lot of
-          ideas, concepts, and visions being put together for the last 10+ years and it was decided that Cody wanted
-          to finally cut back on playing and rather start building. Back in the day software and game engines were
-          expensive, complicated, and pretty much out of reach for someone just starting out. Now, with tools like
-          Unity, UE, Blender, ZBrush, and more available to anyone, there was no reason left to keep those ideas stuck in a notebook or
-          just in thoughts.
-        </p>
+        <div className="np-split">
+          <div>
+            <p className="np-label">About</p>
+            <h2>Founded in 2025.</h2>
+          </div>
+          <div>
+            <p className="np-lede" style={{ marginTop: 0 }}>
+              Project Neverphorm is an independent game studio founded by Cody. The ideas, concepts,
+              and worlds have been piling up for over a decade, and it was finally time to stop just
+              playing games and start building them.
+            </p>
+            <p className="np-lede">
+              Software and engines used to be expensive and out of reach. Now, with tools like Unity,
+              Unreal, Blender, and ZBrush open to anyone, there's no reason left to keep those ideas
+              stuck in a notebook.
+            </p>
+          </div>
+        </div>
       </section>
 
       <section id="contact">
         <div className="np-split">
           <div>
+            <p className="np-label">Join</p>
             <h2>Want to build games with us?</h2>
             <p className="np-lede">
-              We're growing slowly and on purpose. Artists, designers, programmers, and more are welcome to reach out.
+              We're growing slowly and on purpose. Artists, designers, programmers, and more are
+              welcome to reach out.
             </p>
           </div>
           <div>
+            <p className="np-label">Contact</p>
             <h2>Get in touch</h2>
             <p className="np-lede">Business inquiries, feedback, or just a question. Every message gets read.</p>
-            <a className="np-more" href={`mailto:${CONTACT_EMAIL}`}>
-              {CONTACT_EMAIL} →
+            <a className="np-btn" style={{ marginTop: 28 }} href={`mailto:${CONTACT_EMAIL}`}>
+              {CONTACT_EMAIL}
             </a>
           </div>
         </div>
