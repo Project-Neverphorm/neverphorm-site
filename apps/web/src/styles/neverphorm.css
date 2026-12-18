@@ -14,9 +14,9 @@
   --np-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-html { scroll-behavior: smooth; background: var(--np-ink); }
-body {
-  margin: 0;
+html { scroll-behavior: smooth; }
+html, body { margin: 0; background: var(--np-ink) !important; }
+.np {
   background:
     radial-gradient(1200px 600px at 50% -10%, rgba(156, 197, 122, .10), transparent 70%),
     var(--np-ink);
